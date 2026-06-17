@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1050" viewBox="0 0 900 1050" fill="none">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="900" y2="1050" gradientUnits="userSpaceOnUse"><stop stop-color="#E9E2D8"/><stop offset="1" stop-color="#D7D4C4"/></linearGradient><filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="28" stdDeviation="28" flood-opacity=".18"/></filter></defs>
+<rect width="900" height="1050" rx="56" fill="url(#bg)"/><circle cx="760" cy="180" r="160" fill="white" fill-opacity=".18"/><circle cx="130" cy="910" r="210" fill="white" fill-opacity=".13"/>
+<g filter="url(#shadow)"><path d="M336 381C336 292 408 220 497 220C586 220 658 292 658 381" stroke="#183A2C" stroke-width="38" stroke-linecap="round"/><rect x="146" y="362" width="608" height="392" rx="96" fill="#9B7658"/><path d="M449 362V754" stroke="#6F503B" stroke-width="28"/><path d="M226 530H674" stroke="#D9B48F" stroke-width="20" stroke-linecap="round"/><rect x="394" y="492" width="110" height="75" rx="18" fill="#183A2C"/><path d="M192 746L172 836M708 746L728 836" stroke="#183A2C" stroke-width="32" stroke-linecap="round"/></g>
+<text x="54" y="75" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18201D" fill-opacity=".45" letter-spacing="4">TURAN GOODS</text>
+</svg>
